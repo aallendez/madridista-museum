@@ -1,4 +1,6 @@
-/* Core */
+/* CORE CLASSES */
+
+/* Variables to maintain color consistency */
 :root {
     --color-navy: #0b1d45;
     --color-ink: #0a0f24;
@@ -7,6 +9,12 @@
     --color-blue: #00529f;
     --color-sky: #c5e3ff;
 }
+
+.gold {
+    color: var(--color-gold);
+}
+
+/* Element styles */
 
 * {
     margin: 0;
@@ -38,33 +46,29 @@ button {
 }
 
 h1 {
-    font-size: 80px;
+    font-size: 5rem;
     text-transform: uppercase;
     line-height: 1;
-    color: #0b1d45;
 }
 
 h2 {
-    font-size: 56px;
+    font-size: 3rem;
     margin-bottom: 16px;
     text-transform: uppercase;
     line-height: 1;
-    color: #0b1d45;
 }
 
 h3 {
-    font-size: 28px;
+    font-size: 1.75rem;
     margin-bottom: 8px;
     text-transform: uppercase;
     line-height: 1;
-    color: #0b1d45;
 }
 
 p {
     margin-bottom: 12px;
 }
 
-/* Reusable Classes */
 
 /* Skip to main content */
 .skip {
@@ -84,7 +88,69 @@ p {
     top: 10px;
 }
 
-/* NAV BAR CLASSES */
+/* ---------- Keyboard focus ---------- */
+
+a:focus {
+    outline: 3px solid #00529f;
+    outline-offset: 3px;
+}
+
+button:focus {
+  outline: 3px solid #00529f;
+  outline-offset: 3px;
+}
+
+/* COMMON CLASSES ACROSS THE SITE */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.section {
+    padding: 48px;
+}
+
+.section-navy {
+    background-color: var(--color-navy);
+    color: var(--color-cream);
+    padding: 48px;
+}
+
+.card {
+    display: flex;
+    flex: 1;
+    background-color: var(--color-cream);
+    border: 2px solid var(--color-ink);
+    padding: 16px 30px;
+    box-shadow: 6px 6px 0 var(--color-navy);
+    gap: 6px;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+}
+
+.card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 var(--color-gold);
+}
+
+.card h3 {
+    color: var(--color-navy);
+}
+
+.card p {
+    font-weight: 300;
+    color: var(--color-ink);
+}
+
+/* FEATURE BASED CLASSES */
+
+/* Nav Bar */
 
 .nav-bar {
     background-color: #fbf8f1;
@@ -98,7 +164,7 @@ p {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 30px;
+    padding: 20px 48px;
 }
 
 .nav-title {
@@ -115,7 +181,7 @@ p {
 
 .nav-list {
     list-style: none;
-    gap: 6px;
+    gap: 10px;
     display: flex;
 }
 
@@ -129,9 +195,44 @@ p {
 }
 
 .nav-link:hover {
-    background-color: #c5e3ff;
+    background-color: var(--color-navy);
+    color: var(--color-cream);
 }
 
 .nav-link.active {
     background-color: #febe10;
+    box-shadow: 3px 3px 0 var(--color-navy);
+}
+
+/* Footer */
+
+footer ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+footer a {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--color-gold);
+    transition: transform 0.3s ease, color 0.3s ease;
+    text-transform: uppercase;
+}
+
+footer a:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Doors  */
+
+.door-img {
+    width: 50%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border: 2px solid var(--color-ink);
+    margin-bottom: 8px;
+    align-self: center;
 }
