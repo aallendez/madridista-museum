@@ -42,16 +42,19 @@ a {
 }
 
 button {
+    font-family: "Bebas Neue", Arial, sans-serif;
     cursor: pointer;
 }
 
 h1 {
+    font-family: "Bebas Neue", Arial, sans-serif;
     font-size: 5rem;
     text-transform: uppercase;
     line-height: 1;
 }
 
 h2 {
+    font-family: "Bebas Neue", Arial, sans-serif;
     font-size: 3rem;
     margin-bottom: 16px;
     text-transform: uppercase;
@@ -59,10 +62,19 @@ h2 {
 }
 
 h3 {
+    font-family: "Inter", Arial, sans-serif;
     font-size: 1.75rem;
     margin-bottom: 8px;
     text-transform: uppercase;
     line-height: 1;
+}
+
+h4 {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+    line-height: 1;
+    font-weight: lighter;
 }
 
 p {
@@ -102,11 +114,28 @@ button:focus {
 
 /* COMMON CLASSES ACROSS THE SITE */
 
+.note {
+    font-size: 0.875rem;
+    font-style: italic;
+    opacity: 0.7;
+    margin-top: 8px;
+}
+
 .container {
     width: 100%;
     max-width: 1200px;
     margin: auto;
     display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.container-grid {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 20px;
     justify-content: space-between;
 }
@@ -235,4 +264,36 @@ footer a:hover {
     border: 2px solid var(--color-ink);
     margin-bottom: 8px;
     align-self: center;
+}
+
+/* Table  */
+.trophy-table {
+    width: 100%;
+    max-width: 1200px;
+    text-align: left;
+    border-collapse: collapse;
+}
+
+.trophy-table th {
+    border: 1px solid var(--color-cream);
+    padding: 12px 16px;
+    background-color: var(--color-blue);
+    color: var(--color-cream);
+}
+
+.trophy-table td:first-child {
+    font-weight: bold;
+}
+
+.trophy-table td {
+    border: 1px solid var(--color-navy);
+    padding: 12px 17px;
+}
+
+
+.stat-number {
+    font-family: "Bebas Neue", Arial, sans-serif;
+    font-size: 4rem;
+    line-height: 1;
+    color: var(--color-gold);
 }
