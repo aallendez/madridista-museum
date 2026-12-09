@@ -48,8 +48,17 @@
                     <hr>
                     <p class="note">The players wearing the white shirt today</p>
 
+                    <!-- Position filter -->
+                    <div class="squad-filter">
+                        <button class="filter-btn active" value="all" aria-pressed="true">All</button>
+                        <button class="filter-btn" value="gk" aria-pressed="false">Goalkeepers</button>
+                        <button class="filter-btn" value="def" aria-pressed="false">Defenders</button>
+                        <button class="filter-btn" value="mid" aria-pressed="false">Midfielders</button>
+                        <button class="filter-btn" value="fw" aria-pressed="false">Forwards</button>
+                    </div>
+
                     <!-- Goalkeepers -->
-                    <div>
+                    <div class="position-group" id="gk">
                         <h3>Goalkeepers</h3>
                         <div class="legends-grid">
                             <article class="card" id="courtois">
@@ -66,7 +75,7 @@
                     </div>
 
                     <!-- Defenders -->
-                    <div>
+                    <div class="position-group" id="def">
                         <h3>Defenders</h3>
                         <div class="legends-grid">
                             <article class="card" id="carvajal">
@@ -113,7 +122,7 @@
                     </div>
 
                     <!-- Midfielders -->
-                    <div>
+                    <div class="position-group" id="mid">
                         <h3>Midfielders</h3>
                         <div class="legends-grid">
                             <article class="card" id="valverde">
@@ -150,7 +159,7 @@
                     </div>
 
                     <!-- Forwards -->
-                    <div>
+                    <div class="position-group" id="fw">
                         <h3>Forwards</h3>
                         <div class="legends-grid">
                             <article class="card" id="mbappe">

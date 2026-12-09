@@ -68,3 +68,26 @@ if(burger && navList) {
         }
     });
 }
+
+// FEATURE 3: Squad Filter
+
+const filterButtons = document.querySelectorAll(".filter-btn"); // gets array of all the elements with that class, the filter buttons
+const positionGroups = document.querySelectorAll(".position-group"); // gets array of all the elements with that class, the components to be filtered
+
+function filterSquad(filter) {
+    positionGroups.forEach((group) => {
+        group.hidden = (filter === "all" || group.id === filter) ? false : true;
+    });
+
+    filterButtons.forEach((button) => {
+        const isActive = button.value === filter;
+        button.classList.toggle("active", isActive);
+        button.setAttribute("aria-pressed", isActive ? "true" : "false");
+    })
+}
+
+filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+        filterSquad(button.value);
+    });
+})
