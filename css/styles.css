@@ -475,7 +475,7 @@ footer a:hover {
 }
 
 .filter-btn:hover {
-    box-shadow: 5px 5px 0 var(--color-gold);
+    box-shadow: 3px 3px 0 var(--color-gold);
 }
 
 .filter-btn.active {
@@ -592,6 +592,13 @@ footer a:hover {
     .chapter > img {
         width: 100%;
         max-width: 100%;
+    }
+}
+
+/* Advised by professor to add reduce motion option */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
     }
 }
 
