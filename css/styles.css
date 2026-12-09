@@ -377,7 +377,6 @@ footer a:hover {
     margin-bottom: 40vh;
 
     display: flex;
-    flex-wrap: wrap;
     gap: 20px;
 }
 .chapter:nth-child(2) { top: 110px; }
@@ -386,6 +385,10 @@ footer a:hover {
 .chapter:nth-child(5) { top: 140px; }
 .chapter:nth-child(6) { top: 150px; }
 .chapter:nth-child(7) { top: 160px; }
+
+.chapter > div {
+    flex: 1;
+}
 
 .chapter-players {
     margin-top: 16px;
@@ -555,6 +558,12 @@ footer a:hover {
         position: static;
         min-height: 0;
         margin-bottom: 24px;
+        flex-direction: column;
+    }
+
+    .chapter > img {
+        width: 100%;
+        max-width: 100%;
     }
 }
 
