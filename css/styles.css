@@ -143,6 +143,13 @@ button:focus {
     margin-top: 8px;
 }
 
+.subtitle {
+    font-family: "Bebas Neue", Arial, sans-serif;
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
 .container {
     width: 100%;
     max-width: 1200px;

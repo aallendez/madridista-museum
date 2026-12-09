@@ -19,7 +19,7 @@
                     <img id="burger-icon" src="media/menu.svg" alt="">
                 </button>
 
-                <nav>
+                <nav aria-label="Main"> <!-- put label to avoid AXE issue -->
                     <ul class="nav-list" id="nav-list">
                         <li><a href="index.html" class="nav-link">Home</a></li>
                         <li><a href="gallery.html" class="nav-link">Gallery</a></li>
@@ -36,7 +36,7 @@
                     <!-- Title -->
                     <div>
                         <h1>Ooops, this room is <span class="gold">not open to public :(</span></h1>
-                        <p class="note">Visit one of our open rooms instead!</p>
+                        <p class="subtitle">Visit one of our open rooms instead!</p>
                     </div>
 
                     <!-- Rooms -->
