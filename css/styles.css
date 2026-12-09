@@ -22,6 +22,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth; 
+}
+
 body {
     font-family: "Inter", Arial, sans-serif;
     font-size: 16px;
@@ -62,7 +66,7 @@ h2 {
 }
 
 h3 {
-    font-family: "Inter", Arial, sans-serif;
+    font-family: "Bebas Neue", Arial, sans-serif;
     font-size: 1.75rem;
     margin-bottom: 8px;
     text-transform: uppercase;
@@ -70,11 +74,10 @@ h3 {
 }
 
 h4 {
-    font-family: "Inter", Arial, sans-serif;
+    font-family: "Bebas Neue", Arial, sans-serif;
     font-size: 1.25rem;
     margin-bottom: 8px;
     line-height: 1;
-    font-weight: lighter;
 }
 
 p {
@@ -177,6 +180,12 @@ button:focus {
     color: var(--color-ink);
 }
 
+.card button {
+    background-color: var(--color-gold);
+    border: 1px solid var(--color-ink);
+    padding: 10px 16px;
+}
+
 /* FEATURE BASED CLASSES */
 
 /* Nav Bar */
@@ -266,6 +275,19 @@ footer a:hover {
     align-self: center;
 }
 
+/* Fun Facts */
+
+.card#fun-fact {
+    text-align: center;
+    width: 50%;
+    margin: auto;
+}
+
+#fun-fact:hover {
+    transform: none;
+}
+
+
 /* Table  */
 .trophy-table {
     width: 100%;
@@ -297,3 +319,108 @@ footer a:hover {
     line-height: 1;
     color: var(--color-gold);
 }
+
+
+/* Gallery */
+
+.history {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.chapter > img {
+    aspect-ratio: 16 / 9;
+    width: 50%;
+    max-width: 50%;
+    object-fit: cover;
+}
+
+.chapter {
+    background-color: var(--color-cream);
+    color: var(--color-navy);
+    border: 1px solid var(--color-ink);
+    padding: 1rem;
+    box-shadow: 6px 6px 0 var(--color-ink);
+    width: 100%;
+    height: 50vh;
+    max-height: 50vh;
+
+    position: sticky;
+    top: 100px;
+    margin-bottom: 40vh;
+
+    display: flex;
+    gap: 20px;
+}
+.chapter:nth-child(2) { top: 110px; }
+.chapter:nth-child(3) { top: 120px; }
+.chapter:nth-child(4) { top: 130px; }
+.chapter:nth-child(5) { top: 140px; }
+.chapter:nth-child(6) { top: 150px; }
+.chapter:nth-child(7) { top: 160px; }
+
+.chapter-players {
+    margin-top: 16px;
+}
+
+.key-players {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.player {
+    width: 90px;
+    text-align: center;
+    font-family: "Bebas Neue", Arial, sans-serif;
+    line-height: 1.2;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.player img {
+    border-radius: 100%;
+    object-fit: cover;
+    aspect-ratio: 1 / 1;
+    margin-bottom: .5rem;
+}
+
+.legends-grid {
+    display: flex;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 2rem;
+}
+
+.legends-grid img {
+    width: 80%;
+    height: 220px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.legends-grid .card {
+    align-items: center;
+    padding: 12px;
+    max-width: 25%;
+}
+
+.legends-grid .card h4 {
+    font-weight: bold;
+}
+
+.legends-grid .card p {
+    margin-bottom: 0;
+    max-width: 80%;
+}
+
+.legends-grid .card .info {
+    color: var(--color-blue);
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: .75rem;
+}
+

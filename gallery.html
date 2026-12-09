@@ -8,20 +8,18 @@
     </head>
     <body>
 
-        <header>
-            <div>
-                <a href="index.html">
-                    <span>Madridista Museum</span>
-                </a>
+        <a class="skip" href="#main-content">Skip to main content</a>
 
-                <button id="menuButton">Menu</button>
-
-                <nav id="mainNav">
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="squad.html">Squad</a></li>
-                        <li><a href="legends.html">Legends</a></li>
-                        <li><a href="trophies.html">Trophies</a></li>
+        <!-- The nav bar -->
+        <header class="nav-bar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-title"><h3>Madridista Museum</h3></a>
+                <nav>
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                        <li><a href="dressing-room.html" class="nav-link">Dressing Room</a></li>
+                        <li><a href="trophies.html" class="nav-link">Trophies</a></li>
                     </ul>
                 </nav>
             </div>
@@ -29,277 +27,342 @@
 
         <main id="main-content">
 
-            <section>
+            <section class="section-navy">
                 <div>
-                    <h1>The Gallery</h1>
-                    <p>The moments and players that turned Real Madrid into the most successful club in the world, era by era.</p>
+                    <h1>The <span class="gold">Gallery</span></h1>
+                    <h4>The moments and players that turned Real Madrid into the most successful club in the world, era by era.</h4>
                 </div>
             </section>
 
             <section>
-                <div>
+                <div class="section-navy">
                     <h2 id="history-title">The story of Real Madrid</h2>
                     <hr>
-                    <p>More than 120 years of history, told in eight chapters.</p>
+                    <p class="note">More than 120 years of history, told in eight chapters.</p>
 
                     <div>
 
-                        <div>
-                            <p id="chapterCounter">Chapter 1 of 8</p>
-                            <div>
-                                <div id="progressFill"></div>
-                            </div>
-                        </div>
+                        <div class="history">
 
-                        <div>
-
-                            <article>
+                            <article class="chapter">
                                 <img src="media/history/1902.jpg" alt="The Madrid FC team in the early 1900s, wearing their white kit">
                                 <div>
-                                    <p>1902</p>
+                                    <p class="gold"><strong>1902</strong></p>
                                     <h3>A club is born</h3>
                                     <p>On 6 March 1902, a group of young football lovers founded Madrid Football Club. They played on simple fields around the city, wearing an all-white kit.</p>
                                     <p>Nobody knew it yet, but that white shirt would become one of the most famous shirts in the world.</p>
                                 </div>
                             </article>
 
-                            <article>
-
-                                <img src="media/history/1920.jpg" alt="Portrait of King Alfonso XIII">
-                                <div>
-                                    <p>1920</p>
-                                    <h3>A royal name</h3>
-                                    <p>King Alfonso XIII gave the club the title "Real", which means "Royal" in Spanish. A crown was added to the top of the crest.</p>
-                                    <p>From that day on, the club was called Real Madrid.</p>
-                                </div>
-                            </article>
-
-                            <article>
+                            <article class="chapter">
                                 <img src="media/history/1947.jpg" alt="The Santiago Bernabéu stadium in 1955, seen from above">
                                 <div>
-                                    <p>1947</p>
+                                    <p class="gold"><strong>1947</strong></p>
                                     <h3>Bernabéu's dream</h3>
                                     <p>Santiago Bernabéu, a former player, became president in 1943. He dreamed of a huge stadium for the club, and in 1947 the new Chamartín stadium opened its doors.</p>
                                     <p>In 1955 the stadium was renamed in his honour. Bernabéu stayed as president for 35 years.</p>
                                 </div>
                             </article>
 
-                            <article>
+                            <article class="chapter">
                                 <img src="media/history/1956.png" alt="Alfredo Di Stéfano celebrating in the Real Madrid kit">
                                 <div>
-                                    <p>1956</p>
+                                    <p class="gold"><strong>1956</strong></p>
                                     <h3>Kings of Europe</h3>
                                     <p>With Di Stéfano, Puskás and Gento, Real Madrid won the first five European Cups in a row, from 1956 to 1960. The 1960 final ended 7-3 against Eintracht Frankfurt.</p>
                                     <p>In 1966 a young team of Spanish players, known as the "Ye-yé", won a sixth European Cup.</p>
-                                </div>
-                                <div>
-                                    <h4>Key players</h4>
-                                    <article>
-                                        <img src="media/players/di-stefano.jpg" alt="Alfredo Di Stéfano">
-                                        <div>
-                                            <h5>Alfredo Di Stéfano</h5>
-                                            <p>Forward / Argentina / Spain / 1953 - 1964</p>
-                                            <p>The man who changed the history of the club. He scored in five European Cup finals in a row.</p>
-                                            <p>5 European Cups</p>
+                                    <div class="chapter-players">
+                                        <h4>Key players</h4>
+                                        <div class="key-players">
+                                            <a class="player" href="#di-stefano">
+                                                <img src="media/players/di-stefano.jpg" alt="Alfredo Di Stéfano">
+                                                <h5>Alfredo Di Stéfano</h5>
+                                            </a>
+                                            <a class="player" href="#puskas">
+                                                <img src="media/players/puskas.jpg" alt="Ferenc Puskás">
+                                                <h5>Ferenc Puskás</h5>
+                                            </a>
+                                            <a class="player" href="#gento">
+                                                <img src="media/players/gento.jpg" alt="Paco Gento">
+                                                <h5>Paco Gento</h5>
+                                            </a>
                                         </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/puskas.jpg" alt="Ferenc Puskás">
-                                        <div>
-                                            <h5>Ferenc Puskás</h5>
-                                            <p>Forward / Hungary / Spain / 1958 - 1966</p>
-                                            <p>Famous for his powerful left foot. He scored four goals in the 1960 European Cup final.</p>
-                                            <p>242 goals for the club</p>
-                                        </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/gento.jpg" alt="Paco Gento">
-                                        <div>
-                                            <h5>Paco Gento</h5>
-                                            <p>Winger / Spain / 1953 - 1971</p>
-                                            <p>A very fast left winger known as "La Galerna del Cantábrico" (the storm of the Cantabrian Sea).</p>
-                                            <p>6 European Cups</p>
-                                        </div>
-                                    </article>
+                                    </div>
                                 </div>
                             </article>
 
-                            <article>
+                            <article class="chapter">
                                 <img src="media/history/1985.jpg" alt="The five members of La Quinta del Buitre standing together on the pitch">
                                 <div>
-                                    <p>1985</p>
+                                    <p class="gold"><strong>1985</strong></p>
                                     <h3>La Quinta del Buitre</h3>
                                     <p>Five players from the academy, led by Emilio Butragueño "El Buitre", took over the first team.</p>
                                     <p>They won two UEFA Cups in 1985 and 1986, and five Spanish leagues in a row between 1986 and 1990.</p>
-                                </div>
-                                <div>
-                                    <h4>Key players</h4>
-                                    <article>
-                                        <img src="media/players/butragueno.jpg" alt="Emilio Butragueño">
-                                        <div>
-                                            <h5>Emilio Butragueño</h5>
-                                            <p>Forward / Spain / 1984 - 1995</p>
-                                            <p>Leader of "La Quinta del Buitre", a group of academy players who won five leagues in a row.</p>
-                                            <p>6 La Liga titles</p>
+                                    <div class="chapter-players">
+                                        <h4>Key players</h4>
+                                        <div class="key-players">
+                                            <a class="player" href="#butragueno">
+                                                <img src="media/players/butragueno.jpg" alt="Emilio Butragueño">
+                                                <h5>Emilio Butragueño</h5>
+                                            </a>
                                         </div>
-                                    </article>
+                                    </div>
                                 </div>
                             </article>
 
-                            <article>
+                            <article class="chapter">
                                 <img src="media/history/1998.jpg" alt="Zinedine Zidane hitting his famous volley in the 2002 final">
                                 <div>
-                                    <p>1998</p>
+                                    <p class="gold"><strong>1998</strong></p>
                                     <h3>Back on top</h3>
                                     <p>After 32 years without a European Cup, Mijatović scored the winning goal against Juventus in the 1998 final.</p>
                                     <p>Two more came in 2000 and 2002, the last one with Zidane's famous volley. In 2000, FIFA named Real Madrid the best club of the 20th century.</p>
-                                </div>
-                                <div>
-                                    <h4>Key players</h4>
-                                    <article>
-                                        <img src="media/players/hierro.jpg" alt="Fernando Hierro">
-                                        <div>
-                                            <h5>Fernando Hierro</h5>
-                                            <p>Defender / Spain / 1989 - 2003</p>
-                                            <p>A strong captain and a defender who could also score many goals, especially penalties and free kicks.</p>
-                                            <p>3 European Cups</p>
+                                    <div class="chapter-players">
+                                        <h4>Key players</h4>
+                                        <div class="key-players">
+                                            <a class="player" href="#hierro">
+                                                <img src="media/players/hierro.jpg" alt="Fernando Hierro">
+                                                <h5>Fernando Hierro</h5>
+                                            </a>
+                                            <a class="player" href="#raul">
+                                                <img src="media/players/raul.jpg" alt="Raúl González">
+                                                <h5>Raúl González</h5>
+                                            </a>
+                                            <a class="player" href="#roberto-carlos">
+                                                <img src="media/players/roberto-carlos.jpg" alt="Roberto Carlos">
+                                                <h5>Roberto Carlos</h5>
+                                            </a>
+                                            <a class="player" href="#zidane">
+                                                <img src="media/players/zidane.jpg" alt="Zinedine Zidane">
+                                                <h5>Zinedine Zidane</h5>
+                                            </a>
                                         </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/raul.jpg" alt="Raúl González">
-                                        <div>
-                                            <h5>Raúl González</h5>
-                                            <p>Forward / Spain / 1994 - 2010</p>
-                                            <p>A product of the academy and a symbol of the club for 16 years. He was known as "El Ángel de Madrid".</p>
-                                            <p>323 goals for the club</p>
-                                        </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/roberto-carlos.jpg" alt="Roberto Carlos">
-                                        <div>
-                                            <h5>Roberto Carlos</h5>
-                                            <p>Defender / Brazil / 1996 - 2007</p>
-                                            <p>An attacking left back with an amazing shot. His free kicks are still famous today.</p>
-                                            <p>3 European Cups</p>
-                                        </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/zidane.jpg" alt="Zinedine Zidane">
-                                        <div>
-                                            <h5>Zinedine Zidane</h5>
-                                            <p>Midfielder / France / 2001 - 2006</p>
-                                            <p>Pure elegance with the ball. Later, as a coach, he won three Champions Leagues in a row.</p>
-                                            <p>Scored the 2002 final volley</p>
-                                        </div>
-                                    </article>
+                                    </div>
                                 </div>
                             </article>
 
-                            <article>
+                            <article class="chapter">
                                 <img src="media/history/2014.jpg" alt="Sergio Ramos scoring his header against Atlético Madrid in the 2014 final">
                                 <div>
-                                    <p>2014</p>
+                                    <p class="gold"><strong>2014</strong></p>
                                     <h3>La Décima and three in a row</h3>
                                     <p>In the 2014 final in Lisbon, Sergio Ramos scored a header in the 93rd minute. Madrid won in extra time and lifted their tenth European Cup: "La Décima".</p>
                                     <p>Then, with Zidane as coach, the team won three Champions Leagues in a row: 2016, 2017 and 2018.</p>
-                                </div>
-                                <div>
-                                    <h4>Key players</h4>
-                                    <article>
-                                        <img src="media/players/casillas.jpg" alt="Iker Casillas">
-                                        <div>
-                                            <h5>Iker Casillas</h5>
-                                            <p>Goalkeeper / Spain / 1999 - 2015</p>
-                                            <p>Called "San Iker" (Saint Iker) for his impossible saves. He captained the team to La Décima.</p>
-                                            <p>725 matches played</p>
+                                    <div class="chapter-players">
+                                        <h4>Key players</h4>
+                                        <div class="key-players">
+                                            <a class="player" href="#casillas">
+                                                <img src="media/players/casillas.jpg" alt="Iker Casillas">
+                                                <h5>Iker Casillas</h5>
+                                            </a>
+                                            <a class="player" href="#ronaldo">
+                                                <img src="media/players/ronaldo.jpg" alt="Cristiano Ronaldo">
+                                                <h5>Cristiano Ronaldo</h5>
+                                            </a>
+                                            <a class="player" href="#ramos">
+                                                <img src="media/players/ramos.jpg" alt="Sergio Ramos">
+                                                <h5>Sergio Ramos</h5>
+                                            </a>
+                                            <a class="player" href="#marcelo">
+                                                <img src="media/players/marcelo.jpg" alt="Marcelo">
+                                                <h5>Marcelo</h5>
+                                            </a>
                                         </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/ronaldo.jpg" alt="Cristiano Ronaldo">
-                                        <div>
-                                            <h5>Cristiano Ronaldo</h5>
-                                            <p>Forward / Portugal / 2009 - 2018</p>
-                                            <p>The greatest goalscorer in the history of the club, with more goals than matches played.</p>
-                                            <p>450 goals in 438 matches</p>
-                                        </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/ramos.jpg" alt="Sergio Ramos">
-                                        <div>
-                                            <h5>Sergio Ramos</h5>
-                                            <p>Defender / Spain / 2005 - 2021</p>
-                                            <p>A fearless captain. His header in the 93rd minute of the 2014 final is one of the most famous goals ever.</p>
-                                            <p>4 European Cups</p>
-                                        </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/marcelo.jpg" alt="Marcelo">
-                                        <div>
-                                            <h5>Marcelo</h5>
-                                            <p>Defender / Brazil / 2007 - 2022</p>
-                                            <p>A joyful left back with incredible skill. He left as the player with the most trophies at the time.</p>
-                                            <p>25 trophies with Madrid</p>
-                                        </div>
-                                    </article>
+                                    </div>
                                 </div>
                             </article>
 
-                            <article>
+                            <article class="chapter">
                                 <img src="media/history/2022.jpg" alt="Joselu celebrating his goal against Bayern Munich with Vinícius and Bellingham">
                                 <div>
-                                    <p>2022</p>
+                                    <p class="gold"><strong>2022</strong></p>
                                     <h3>The kings of comebacks</h3>
                                     <p>In 2022, Madrid knocked out PSG, Chelsea and Manchester City with incredible late comebacks, and then beat Liverpool in the final. In 2024, Joselu scored twice in the last minutes against Bayern Munich, and the team won number 15 at Wembley.</p>
                                     <p>The next chapter is still being written. ¡Hala Madrid!</p>
-                                </div>
-                                <div>
-                                    <h4>Key players</h4>
-                                    <article>
-                                        <img src="media/players/modric.jpg" alt="Luka Modrić">
-                                        <div>
-                                            <h5>Luka Modrić</h5>
-                                            <p>Midfielder / Croatia / 2012 - 2025</p>
-                                            <p>The magician of the midfield and winner of the 2018 Ballon d'Or. The most decorated player in club history.</p>
-                                            <p>28 trophies with Madrid</p>
+                                    <div class="chapter-players">
+                                        <h4>Key players</h4>
+                                        <div class="key-players">
+                                            <a class="player" href="#modric">
+                                                <img src="media/players/modric.jpg" alt="Luka Modrić">
+                                                <h5>Luka Modrić</h5>
+                                            </a>
+                                            <a class="player" href="#benzema">
+                                                <img src="media/players/benzema.jpg" alt="Karim Benzema">
+                                                <h5>Karim Benzema</h5>
+                                            </a>
+                                            <a class="player" href="#kroos">
+                                                <img src="media/players/kroos.jpg" alt="Toni Kroos">
+                                                <h5>Toni Kroos</h5>
+                                            </a>
                                         </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/benzema.jpg" alt="Karim Benzema">
-                                        <div>
-                                            <h5>Karim Benzema</h5>
-                                            <p>Forward / France / 2009 - 2023</p>
-                                            <p>Second top scorer in club history. He won the Ballon d'Or in 2022 after an incredible season.</p>
-                                            <p>354 goals for the club</p>
-                                        </div>
-                                    </article>
-                                    <article>
-                                        <img src="media/players/kroos.jpg" alt="Toni Kroos">
-                                        <div>
-                                            <h5>Toni Kroos</h5>
-                                            <p>Midfielder / Germany / 2014 - 2024</p>
-                                            <p>A master of passing who almost never lost the ball. He retired as a champion of Europe.</p>
-                                            <p>5 European Cups</p>
-                                        </div>
-                                    </article>
+                                    </div>
                                 </div>
                             </article>
 
                         </div>
 
-                        <div>
-                            <button type="button" id="previousButton">&larr; Previous chapter</button>
-                            <button type="button" id="nextButton">Next chapter &rarr;</button>
-                        </div>
+                        
 
                     </div>
+                </div>
+            </section>
+
+            <section id="legends" class="section">
+                <div>
+                    <h2>The Legends</h2>
+                    <hr>
+                    <p class="note">The players who wrote each chapter of Real Madrid's story</p>
+
+                    <!-- 1956 -->
+                    <div>
+                        <h3>1956: Kings of Europe</h3>
+                        <div class="legends-grid">
+                            <article class="card" id="di-stefano">
+                                <img src="media/players/di-stefano.jpg" alt="Alfredo Di Stéfano">
+                                <h4>Alfredo Di Stéfano</h4>
+                                <p class="info">ST / Argentina / Spain / 1953 - 1964</p>
+                                <p>The man who changed the history of the club. He scored in five European Cup finals in a row.</p>
+                                <p class="note">5 European Cups</p>
+                            </article>
+                            <article class="card" id="puskas">
+                                <img src="media/players/puskas.jpg" alt="Ferenc Puskás">
+                                <h4>Ferenc Puskás</h4>
+                                <p class="info">ST / Hungary / Spain / 1958 - 1966</p>
+                                <p>Famous for his powerful left foot. He scored four goals in the 1960 European Cup final.</p>
+                                <p class="note">242 goals for the club</p>
+                            </article>
+                            <article class="card" id="gento">
+                                <img src="media/players/gento.jpg" alt="Paco Gento">
+                                <h4>Paco Gento</h4>
+                                <p class="info">LW / Spain / 1953 - 1971</p>
+                                <p>A very fast left winger known as "La Galerna del Cantábrico" (the storm of the Cantabrian Sea).</p>
+                                <p class="note">6 European Cups</p>
+                            </article>
+                        </div>
+                    </div>
+
+
+
+                    <!-- 1985 -->
+                    <div>
+                        <h3>1985: La Quinta del Buitre</h3>
+                        <div class="legends-grid">
+                            <article class="card" id="butragueno">
+                                <img src="media/players/butragueno.jpg" alt="Emilio Butragueño">
+                                <h4>Emilio Butragueño</h4>
+                                <p class="info">ST / Spain / 1984 - 1995</p>
+                                <p>Leader of "La Quinta del Buitre", a group of academy players who won five leagues in a row.</p>
+                                <p class="note">6 La Liga titles</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- 1998 -->
+                    <div>
+                        <h3>1998: Back on top</h3>
+                        <div class="legends-grid">
+                            <article class="card" id="hierro">
+                                <img src="media/players/hierro.jpg" alt="Fernando Hierro">
+                                <h4>Fernando Hierro</h4>
+                                <p class="info">CB / Spain / 1989 - 2003</p>
+                                <p>A strong captain and a defender who could also score many goals, especially penalties and free kicks.</p>
+                                <p class="note">3 European Cups</p>
+                            </article>
+                            <article class="card" id="raul">
+                                <img src="media/players/raul.jpg" alt="Raúl González">
+                                <h4>Raúl González</h4>
+                                <p class="info">ST / Spain / 1994 - 2010</p>
+                                <p>A product of the academy and a symbol of the club for 16 years. He was known as "El Ángel de Madrid".</p>
+                                <p class="note">323 goals for the club</p>
+                            </article>
+                            <article class="card" id="roberto-carlos">
+                                <img src="media/players/roberto-carlos.jpg" alt="Roberto Carlos">
+                                <h4>Roberto Carlos</h4>
+                                <p class="info">LB / Brazil / 1996 - 2007</p>
+                                <p>An attacking left back with an amazing shot. His free kicks are still famous today.</p>
+                                <p class="note">3 European Cups</p>
+                            </article>
+                            <article class="card" id="zidane">
+                                <img src="media/players/zidane.jpg" alt="Zinedine Zidane">
+                                <h4>Zinedine Zidane</h4>
+                                <p class="info">CAM / France / 2001 - 2006</p>
+                                <p>Pure elegance with the ball. Later, as a coach, he won three Champions Leagues in a row.</p>
+                                <p class="note">Scored the 2002 final volley</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- 2014 -->
+                    <div>
+                        <h3>2014: La Décima and three in a row</h3>
+                        <div class="legends-grid">
+                            <article class="card" id="casillas">
+                                <img src="media/players/casillas.jpg" alt="Iker Casillas">
+                                <h4>Iker Casillas</h4>
+                                <p class="info">GK / Spain / 1999 - 2015</p>
+                                <p>Called "San Iker" (Saint Iker) for his impossible saves. He captained the team to La Décima.</p>
+                                <p class="note">725 matches played</p>
+                            </article>
+                            <article class="card" id="ronaldo">
+                                <img src="media/players/ronaldo.jpg" alt="Cristiano Ronaldo">
+                                <h4>Cristiano Ronaldo</h4>
+                                <p class="info">ST / Portugal / 2009 - 2018</p>
+                                <p>The greatest goalscorer in the history of the club, with more goals than matches played.</p>
+                                <p class="note">450 goals in 438 matches</p>
+                            </article>
+                            <article class="card" id="ramos">
+                                <img src="media/players/ramos.jpg" alt="Sergio Ramos">
+                                <h4>Sergio Ramos</h4>
+                                <p class="info">CB / Spain / 2005 - 2021</p>
+                                <p>A fearless captain. His header in the 93rd minute of the 2014 final is one of the most famous goals ever.</p>
+                                <p class="note">4 European Cups</p>
+                            </article>
+                            <article class="card" id="marcelo">
+                                <img src="media/players/marcelo.jpg" alt="Marcelo">
+                                <h4>Marcelo</h4>
+                                <p class="info">LB / Brazil / 2007 - 2022</p>
+                                <p>A joyful left back with incredible skill. He left as the player with the most trophies at the time.</p>
+                                <p class="note">25 trophies with Madrid</p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- 2022 -->
+                    <div>
+                        <h3>2022: The kings of comebacks</h3>
+                        <div class="legends-grid">
+                            <article class="card" id="modric">
+                                <img src="media/players/modric.jpg" alt="Luka Modrić">
+                                <h4>Luka Modrić</h4>
+                                <p class="info">CM / Croatia / 2012 - 2025</p>
+                                <p>The magician of the midfield and winner of the 2018 Ballon d'Or. The most decorated player in club history.</p>
+                                <p class="note">28 trophies with Madrid</p>
+                            </article>
+                            <article class="card" id="benzema">
+                                <img src="media/players/benzema.jpg" alt="Karim Benzema">
+                                <h4>Karim Benzema</h4>
+                                <p class="info">ST / France / 2009 - 2023</p>
+                                <p>Second top scorer in club history. He won the Ballon d'Or in 2022 after an incredible season.</p>
+                                <p class="note">354 goals for the club</p>
+                            </article>
+                            <article class="card" id="kroos">
+                                <img src="media/players/kroos.jpg" alt="Toni Kroos">
+                                <h4>Toni Kroos</h4>
+                                <p class="info">CM / Germany / 2014 - 2024</p>
+                                <p>A master of passing who almost never lost the ball. He retired as a champion of Europe.</p>
+                                <p class="note">5 European Cups</p>
+                            </article>
+                        </div>
+                    </div>
+
                 </div>
             </section>
 
         </main>
 
         <footer>
-            <div>
-                <nav>
+            <div class="section-navy">
+                <nav >
                     <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="squad.html">Squad</a></li>
@@ -307,7 +370,7 @@
                     <li><a href="trophies.html">Trophies</a></li>
                     </ul>
                 </nav>
-                <div>
+                <div class="disclaimer">
                     <p><strong>Disclaimer:</strong> This website is a university project made for educational purposes only. It is not an official website and is not affiliated with, endorsed by or connected to Real Madrid C.F. The club name and crest are trademarks and copyright of their respective owners and are used here only for non-commercial, educational purposes. Player photos come from Wikipedia (Wikimedia Commons), where their authors share them under free Creative Commons licenses. Some historical photos belong to their original owners (such as Real Madrid C.F.) and are only used here as part of a class project.</p>
                 </div>
             </div>
