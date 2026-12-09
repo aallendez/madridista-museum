@@ -8,44 +8,53 @@
     </head>
     <body>
 
-        <a>Skip to main content</a>
+        <a class="skip" href="#main-content">Skip to main content</a>
 
         <!-- The nav bar -->
-        <header>
-            <h1>Madridista Museum</h1>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="squad.html">Squad</a></li>
-                    <li><a href="legends.html">Legends</a></li>
-                    <li><a href="trophies.html">Trophies</a></li>
-                </ul>
-            </nav>
+        <header class="nav-bar">
+            <div class="nav-container">
+                <a href="index.html" class="nav-title"><h3>Madridista Museum</h3></a>
+
+                <button id="burger" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list">
+                    <img id="burger-icon" src="media/menu.svg" alt="">
+                </button>
+
+                <nav>
+                    <ul class="nav-list" id="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                        <li><a href="dressing-room.html" class="nav-link">Dressing Room</a></li>
+                        <li><a href="trophies.html" class="nav-link">Trophies</a></li>
+                    </ul>
+                </nav>
+            </div>
         </header>
 
-        <main>
-            <!-- Hero -->
-            <section>
+        <main id="main-content">
+            <section class="section-navy">
                 <div>
                     <!-- Title -->
                     <div>
-                        <h1>Ooops, this room is not open to public :(</h1>
-                        <p>Visit one of our open rooms instead!</p>
+                        <h1>Ooops, this room is <span class="gold">not open to public :(</span></h1>
+                        <p class="note">Visit one of our open rooms instead!</p>
                     </div>
 
                     <!-- Rooms -->
                      <div>
                         <h2>Rooms</h2>
-                        <div>
-                            <a>
+                        <div class="container">
+                            <a class="card" href="gallery.html">
+                                <img src="media/doors/gallery-door.png" alt="Old Real Madrid match photo" class="door-img">
                                 <h3>The Gallery</h3>
                                 <p>Explore Real Madrid's history with legendary moments and legendary players</p>
                             </a>
-                            <a>
+                            <a class="card" href="dressing-room.html">
+                                <img src="media/doors/squad-door.jpg" alt="Jude Bellingham celebrating" class="door-img">
                                 <h3>Dressing Room</h3>
                                 <p>Explore Real Madrid's dressing room. Find out about the current squad and learn fun facts about them</p>
                             </a>
-                            <a>
+                            <a class="card" href="trophies.html">
+                                <img src="media/doors/trophy-door.png" alt="Toni Kroos with the UCL trophy (2017)" class="door-img">
                                 <h3>Trophy Atrium</h3>
                                 <p>Explore Real Madrid's trophy room, the club with most titles in football history</p>
                             </a>
@@ -56,8 +65,8 @@
 
         </main>
 
-        <footer >
-            <div >
+        <footer>
+            <div class="section-navy">
                 <nav >
                     <ul>
                     <li><a href="index.html">Home</a></li>

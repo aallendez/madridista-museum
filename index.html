@@ -17,8 +17,13 @@
         <header class="nav-bar">
             <div class="nav-container">
                 <a href="index.html" class="nav-title"><h3>Madridista Museum</h3></a>
+
+                <button id="burger" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-list">
+                    <img id="burger-icon" src="media/menu.svg" alt="">
+                </button>
+
                 <nav>
-                    <ul class="nav-list">
+                    <ul class="nav-list" id="nav-list">
                         <li><a href="index.html" class="nav-link active">Home</a></li>
                         <li><a href="gallery.html" class="nav-link">Gallery</a></li>
                         <li><a href="dressing-room.html" class="nav-link">Dressing Room</a></li>
@@ -35,7 +40,7 @@
                     <!-- Title -->
                     <div>
                         <h1>Welcome to the <span class="gold">Madridista Museum</span></h1>
-                        <p>A fan-made museum about Real Madrid. Start your visit by entering a room</p>
+                        <h4>A fan-made museum about Real Madrid. Start your visit by entering a room</h4>
                     </div>
 
                     <!-- Rooms -->
@@ -66,8 +71,9 @@
             <section class="section">
                 <article id="fun-fact" class="fun-fact card">
                         <h2>Did you know?</h2>
-                        <p>Real Madrid was founded on 6 March 1902 as Madrid Football Club.</p>
-                        <button>Show me another fact</button>
+                        <p id="fun-fact-text">Real Madrid was founded on 6 March 1902 as Madrid Football Club.</p>
+                        <p id="fun-fact-count" class="note">Fact 1 of 17</p>
+                        <button id="fun-fact-button">Show me another fact</button>
                 </article>
             </section>
         </main>

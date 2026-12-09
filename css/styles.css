@@ -115,6 +115,25 @@ button:focus {
   outline-offset: 3px;
 }
 
+/* Burger */
+
+.burger {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    position: relative;
+    top: -6px;
+    right: -70px;
+}
+
+.burger img {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
+
 /* COMMON CLASSES ACROSS THE SITE */
 
 .note {
@@ -184,6 +203,11 @@ button:focus {
     background-color: var(--color-gold);
     border: 1px solid var(--color-ink);
     padding: 10px 16px;
+    transition: box-shadow 0.3s ease;;
+}
+
+.card button:hover {
+    box-shadow: 5px 5px 0 var(--color-gold);
 }
 
 /* FEATURE BASED CLASSES */
@@ -285,6 +309,7 @@ footer a:hover {
 
 #fun-fact:hover {
     transform: none;
+    box-shadow: 6px 6px 0 var(--color-ink);
 }
 
 
@@ -345,14 +370,14 @@ footer a:hover {
     padding: 1rem;
     box-shadow: 6px 6px 0 var(--color-ink);
     width: 100%;
-    height: 50vh;
-    max-height: 50vh;
+    min-height: 50vh;
 
     position: sticky;
     top: 100px;
     margin-bottom: 40vh;
 
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
 }
 .chapter:nth-child(2) { top: 110px; }
@@ -390,6 +415,7 @@ footer a:hover {
 
 .legends-grid {
     display: flex;
+    flex-wrap: wrap;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     gap: 16px;
     margin-bottom: 2rem;
@@ -405,7 +431,8 @@ footer a:hover {
 .legends-grid .card {
     align-items: center;
     padding: 12px;
-    max-width: 25%;
+    flex: none;
+    width: 25%;
 }
 
 .legends-grid .card h4 {
@@ -422,5 +449,112 @@ footer a:hover {
     text-transform: uppercase;
     font-weight: bold;
     font-size: .75rem;
+}
+
+
+
+/* MEDIA QUERIES */
+
+@media (max-width: 768px) {
+
+    h1 { 
+        font-size: 3rem; 
+    }
+    h2 { 
+        font-size: 2rem; 
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .section {
+        padding: 24px 16px;
+    }
+
+
+    .section-navy {
+        padding: 24px 16px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .stat-number { 
+        font-size: 3rem; 
+    }
+
+    /* Nav (temporary until the burger menu exists) */
+    .nav-container {
+        padding: 16px 20px;
+    }
+
+    .nav-list {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-cream);
+        border-bottom: 3px solid var(--color-ink);
+        padding: 16px 20px;
+    }
+
+    .nav-list.open {
+        display: flex;
+    }
+
+    .nav-link {
+        padding: 6px 10px;
+    }
+
+    /* Layouts */
+    .container {
+        flex-direction: column;
+    }
+
+    .container-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card#fun-fact {
+        width: 100%;
+    }
+
+    .legends-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .legends-grid img {
+        height: 160px;
+    }
+
+    .legends-grid .card {
+        width: 47%;
+    }
+
+    footer ul {
+        flex-wrap: wrap;
+    }
+
+    /* Trophy table */
+    .trophy-table th {
+        padding: 8px 10px;
+        font-size: 0.875rem;
+    }
+    
+    .trophy-table td {
+        padding: 8px 10px;
+        font-size: 0.875rem;
+    }
+
+    /* Gallery chapters */
+    .chapter {
+        position: static;
+        min-height: 0;
+        margin-bottom: 24px;
+    }
 }
 
