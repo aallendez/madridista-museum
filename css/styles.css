@@ -349,7 +349,7 @@ footer a:hover {
     font-family: "Bebas Neue", Arial, sans-serif;
     font-size: 4rem;
     line-height: 1;
-    color: var(--color-gold);
+    color: var(--color-blue);
 }
 
 
@@ -392,6 +392,13 @@ footer a:hover {
 .chapter:nth-child(5) { top: 140px; }
 .chapter:nth-child(6) { top: 150px; }
 .chapter:nth-child(7) { top: 160px; }
+
+.chapter .gold {
+    display: inline-block;
+    background-color: var(--color-gold);
+    color: var(--color-ink);
+    padding: 2px 8px;
+}
 
 .chapter > div {
     flex: 1;
@@ -520,7 +527,10 @@ footer a:hover {
     }
 
     .stat-number { 
-        font-size: 3rem; 
+        font-family: "Bebas Neue", Arial, sans-serif;
+        font-size: 3rem;
+        line-height: 1;
+        color: var(--color-navy);
     }
 
     /* Nav (temporary until the burger menu exists) */
